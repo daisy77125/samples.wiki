@@ -6,7 +6,10 @@
 `git config --list`
 
 `git status`
-
+  
+  
+  
+  
 # Alias for Remote Repo
 A remote repo is identified by url, i.e., `<remote-repo-url>`  
   
@@ -18,6 +21,10 @@ To check what is the `<remote-repo-url>` for the current local repo:
 Below is a sample outcome:  
 `origin	<remote-repo-url> (fetch)`  
 `origin	<remote-repo-url> (push)`
+  
+  
+  
+  
 
 # Sync with Remote Repo
 ## Pull/Fetch from origin
