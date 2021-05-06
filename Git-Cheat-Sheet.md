@@ -6,10 +6,9 @@
 `git config --list`
 
 `git status`
-  
-  
-  
-  
+
+<br/><br/><br/><br/><br/>
+
 # Alias for Remote Repo
 A remote repo is identified by url, i.e., `<remote-repo-url>`  
   
