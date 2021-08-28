@@ -1,7 +1,7 @@
 # Setup for Local Repo
 
 `git init` or `git clone <remote-repo-url>`  // a local repo will be created as a result  
-`git config user.name "Jane Doe"`  // for just one repo; add `--global flag to set as default config  
+`git config user.name "Jane Doe"`  // for just one repo; add `--global` flag to set as default config  
 `git config user.email "jane.doe@example.com"`  // for just one repo; add `--global` flag to set as default config  
 `git config --list`
 
