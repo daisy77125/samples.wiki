@@ -15,6 +15,19 @@
 
 <br/><br/><br/><br/><br/>
 
+# Undo things
+## Checkout
+`git checkout <commit-id>`  
+`git checkout <branch-name>`  
+
+## Revert
+`git revert <commit-id>`  
+
+## Reset
+`git reset <commit-id> [--hard]`  
+
+<br/><br/><br/><br/><br/>
+
 # Alias for Remote Repo
 A remote repo is identified by url, i.e., `<remote-repo-url>`  
   
