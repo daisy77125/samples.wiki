@@ -28,6 +28,15 @@
 
 <br/><br/><br/><br/><br/>
 
+# Branching
+## Create a new branch but remains on the current branch
+`git branch <branch-name>`  
+
+## Create a new branch and checkout to it
+`git checkout -b <branch-name>`  
+
+<br/><br/><br/><br/><br/>
+
 # Alias for Remote Repo
 A remote repo is identified by url, i.e., `<remote-repo-url>`  
   
