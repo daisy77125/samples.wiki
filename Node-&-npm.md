@@ -6,10 +6,13 @@
 ***
 
 npm init // create package.json
+
 npm install // create folder node_modules & package-lock.json
+
 npm install -D nodemon // -D represents devDependencies
 
 ***
 
 Module Wrapper Function
+
 function(_exports_, _require_, module, __filename, __dirname){ ... }()
