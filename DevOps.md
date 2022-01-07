@@ -1,0 +1,1 @@
+deploy mern to heroku: https://github.com/juliojgarciaperez/deploy-mern
